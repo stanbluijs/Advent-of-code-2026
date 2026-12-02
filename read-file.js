@@ -1,4 +1,4 @@
-import fs from 'fs';
+import fs from 'node:fs';
 
 export default async function readFile(filePath) {
 	let lines = [];
